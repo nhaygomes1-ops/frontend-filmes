@@ -1,0 +1,184 @@
+/* =========================================
+   1. FUNDO GERAL DA TELA
+   ========================================= */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0f172a; /* Azul marinho escuro / Dark mode */
+  color: #f8fafc;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* =========================================
+   2. CARD/CONTAINER PRINCIPAL
+   ========================================= */
+.container {
+  width: 100%;
+  max-width: 600px;
+  margin: 40px 20px;
+  background-color: #1e293b; /* Caixa central com tom mais destacado */
+  padding: 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+}
+
+/* =========================================
+   3. TÍTULOS
+   ========================================= */
+h1 {
+  text-align: center;
+  color: #38bdf8; /* Azul Cyan vibrante */
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+h2 {
+  color: #e2e8f0;
+  border-bottom: 2px solid #334155;
+  padding-bottom: 8px;
+  margin-top: 35px;
+  font-size: 1.4rem;
+}
+
+/* =========================================
+   4. FORMULÁRIO E INPUTS
+   ========================================= */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.formulario input {
+  padding: 14px;
+  background-color: #0f172a;
+  border: 1.5px solid #334155;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.formulario input:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.formulario input::placeholder {
+  color: #64748b;
+}
+
+/* Botão Principal de Salvar/Cadastrar */
+.btn-salvar {
+  background: linear-gradient(135deg, #38bdf8 0%, #0284c7 100%);
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.2s ease;
+  margin-top: 6px;
+}
+
+.btn-salvar:hover {
+  box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+}
+
+.btn-salvar:active {
+  transform: scale(0.98);
+}
+
+/* =========================================
+   5. LISTA DE FILMES
+   ========================================= */
+.lista-filmes {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+.item-filme {
+  background-color: #0f172a;
+  padding: 16px 20px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #334155;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.item-filme:hover {
+  transform: translateX(4px);
+  border-color: #38bdf8;
+}
+
+.info-filme {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.titulo-filme {
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #f1f5f9;
+  text-transform: capitalize;
+}
+
+.detalhes-filme {
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.detalhes-filme strong {
+  color: #38bdf8;
+}
+
+/* =========================================
+   6. BOTÕES EDITAR E EXCLUIR
+   ========================================= */
+.botoes-acao {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-editar {
+  background-color: #f59e0b;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-editar:hover {
+  background-color: #d97706;
+}
+
+.btn-excluir {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.2s ease;
+}
+
+.btn-excluir:hover {
+  background-color: #dc2626;
+}
